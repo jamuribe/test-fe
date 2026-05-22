@@ -1,0 +1,8 @@
+{
+  "appTitle": "MOTO APP",
+  "home": {
+    "welcome": "Willkommen bei der Anwendung!",
+    "intro": "Willkommen bei der Anwendung, in der es <0>bekannte</0> Probleme gibt.",
+    "sidenote": "Hinweis: Wenn Sie eine Lösung implementieren, ändern Sie bitte nicht den i18n-Text."
+  }
+}
